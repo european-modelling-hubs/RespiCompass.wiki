@@ -1,17 +1,17 @@
-Projections should be stored as a comma-separated value (CSV) file in your `model-output/team-model` folder.
+Projections should be stored as a [parquet file](https://parquet.apache.org/) in your `model-output/team-model` folder.
 
-The CSV file must use a standardised file name, and contain specific variable names and values which identify the projections you are submitting. The automatic check validates both the filename and file contents to ensure the file is correct.
+The parquet file must use a standardised file name, and contain specific variable names and values which identify the projections you are submitting. The automatic check validates both the filename and file contents to ensure the file is correct.
 
 ## File name
 Each projection file within the subdirectory should have the following name format:
 
-`YYYY-MM-DD-team-model.csv`
+`<season_cycle_round_id>-<team>-<model>.parquet`
 
-The date `YYYY-MM-DD` is the origin date of the forecast (i.e., last day of submission window). The `team` and `model` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file).
+The `<season_cycle_round_id>` is defined for each submission round and disease. The `team` and `model` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file).
 
 ## File format
 ### Required variables
-The CSV file must be contain only the following columns (in any order). No additional columns are allowed.
+The parquet file must be contain only the following columns (in any order). No additional columns are allowed.
 
 | column | column type | description |
 | -------- | -------- | ------- |
