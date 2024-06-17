@@ -8,19 +8,19 @@ Scenario projections has to be submitted using pull requests from a forked versi
 
 	To do so you need first to create a *Personal access token* (info [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)) with at least the _repo_, _workflow_ and _admin:org_ scopes enabled.
 
-3. [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `respicompass` repository using the  GitHub cli:
+3. [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `RespiCompass` repository using the  GitHub cli:
 	
-	*gh repo fork european-modelling-hubs/respicompass --clone=true*
+	*gh repo fork european-modelling-hubs/RespiCompass --clone=true*
  
-4. Set default repository to use when querying the GitHub API for local clone to `respicompass` using:  
+4. Set default repository to use when querying the GitHub API for local clone to `RespiCompass` using:  
 
-	*gh repo set-default european-modelling-hubs/respicompass*
+	*gh repo set-default european-modelling-hubs/RespiCompass*
 
 5. Be sure your local fork is up to date with the original repo, syncing it:
 	
 	*git checkout main*
 
-	*gh repo sync <your_github_handle>/respicompass -b main*
+	*gh repo sync <your_github_handle>/RespiCompass -b main*
 	
 	*git pull*
 
@@ -42,7 +42,7 @@ Scenario projections has to be submitted using pull requests from a forked versi
 	
 	*git commit -m "Commit comment"*
 
-10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the [RespiCompass](https://github.com/european-modelling-hubs/respicompass) repository. Please use your team name, model name and submission date as the *title* of the pull request.
+10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the [RespiCompass](https://github.com/european-modelling-hubs/RespiCompass) repository. Please use your team name, model name and submission date as the *title* of the pull request.
 
 	*gh pr create*
 
