@@ -1,0 +1,17 @@
+Welcome to the RespiCompass wiki!
+
+For lastest visualisations and reports, go to [RespiCompass Website](TODO).
+
+This Wiki contains technical details required for submitting scenario projections to RespiCompass.
+
+In this Wiki, you will find guidance on how to [prepare for the first submission](Preparing-to-submit), how to structure your projections in the right [format](Submission-format), and how to submit via the GitHub [website](Submitting-using-GitHub-Website) or [command line](Submitting-using-GitHub-Command-Line).
+
+### Wiki Contents
+
+* [How to Join RespiCompass](How-to-join)
+* [Preparing to Submit](Preparing-to-submit)
+  * [Metadata](Metadata)
+* Submission Format(Submission-format)
+* Submitting
+  * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
+  * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
