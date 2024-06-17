@@ -49,7 +49,3 @@ Scenario projections has to be submitted using pull requests from a forked versi
 11. Wait for validation and merge.
 
 **FOR SUBSEQUENT SUBMISSIONS REPEAT FROM POINT 5**. 
-
-
-Validation scripts are available [here](@LINK_TO_VALIDATIONSCRIPT@) to check your submission format before issuing the pull request. 
-
