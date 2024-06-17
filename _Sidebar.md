@@ -4,7 +4,7 @@
 
 </div>
 
-* [How to Join RespiCast](How-to-join)
+* [How to Join RespiCompass](How-to-join)
 * [Preparing to Submit](Preparing-to-submit)
   * [Metadata](Metadata)
 * [Submission Format](Submission-format)
