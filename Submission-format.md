@@ -18,13 +18,13 @@ The parquet file must be contain only the following columns (in any order). No a
 | -------- | -------- | ------- |
 | [`round_id`](#round_id) | string | The id of the submission round, e.g. '2020-2025_1_FLU', composed by the season cycle ('2024_2025_1') plus the disease ('FLU'). Will be defined for each round. |
 | [`scenario_id`](#scenario_id) | string | Id of the scenario as described in the round specifications (e.g. 'A', 'B', ...)|
-| [`target`](#target) | string | One of the targets defined/allowed for the round |
+| [`target`](#target) | string | One of the targets defined/allowed for the round. |
 | [`location`](#target_horizon) | ISO2 string | One of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes for the European country. We provide a [geocode file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 codes or, if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html). |
-| [`pop_group`](#pop_group) | string | The age bin, or another population breakdown identifier, as defined in the round specs |
+| [`pop_group`](#pop_group) | string | The age bin, or another population breakdown identifier, as defined in the round specs. |
 | [`horizon`](#horizon) | integer | Values in the horizon column must be an integer indicating the weeks ahead from the origin date corresponding to the predicted value. Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/supporting-files/iso_weeks.csv) for CSV files converting between dates and ISO weeks.|
 | [`target_end_date`](#target_end_date) | date string | Target date corresponding to the projected value. Values must be a date in the format `YYYY-MM-DD`. |
-| [`output_type`](#output_type) | String | One of "quantile" or "sample" |
-| [`output_type_id`](#output_type_id) | String/Integer | When `output_type = "sample"` shall bean integer from 1 to 100 identifying the stochastic run for sample data. When `output_type = "quantile"`, one of the 23 accepted quantiles, i.e. 0.010 0.025 0.050 0.100 0.150 0.200 0.250 0.300 0.350 0.400 0.450 0.500 0.550 0.600 0.650 0.700 0.750 0.800 0.850 0.900 0.950 0.975 0.990 |
-| [`value`](#value) | float | The value of the prediction for the given target |
+| [`output_type`](#output_type) | String | One of "quantile" or "sample". |
+| [`output_type_id`](#output_type_id) | String/Integer | When `output_type = "sample"` shall bean integer from 1 to 100 identifying the stochastic run for sample data. When `output_type = "quantile"`, one of the 23 accepted quantiles, i.e. 0.010 0.025 0.050 0.100 0.150 0.200 0.250 0.300 0.350 0.400 0.450 0.500 0.550 0.600 0.650 0.700 0.750 0.800 0.850 0.900 0.950 0.975 0.990 . |
+| [`value`](#value) | float | The value of the prediction for the given target. |
 
 (*): The origin date of the scenario simulations will be defined for each round and season_cycle and mentioned explicitly in the github Wiki documentation. 
