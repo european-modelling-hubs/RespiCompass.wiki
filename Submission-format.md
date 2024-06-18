@@ -27,3 +27,4 @@ The parquet file must be contain only the following columns (in any order). No a
 | [`output_type_id`](#output_type_id) | String/Integer | When `output_type = "sample"` shall bean integer from 1 to 100 identifying the stochastic run for sample data. When `output_type = "quantile"`, one of the 23 accepted quantiles, i.e. 0.010 0.025 0.050 0.100 0.150 0.200 0.250 0.300 0.350 0.400 0.450 0.500 0.550 0.600 0.650 0.700 0.750 0.800 0.850 0.900 0.950 0.975 0.990 |
 | [`value`](#value) | float | The value of the prediction for the given target |
 
+(*): The origin date of the scenario simulations will be defined for each round and season_cycle and mentioned explicitly in the github Wiki documentation. 
