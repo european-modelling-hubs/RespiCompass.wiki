@@ -28,7 +28,7 @@ Examples of a valid model_abbr string are `MechBayes` or `SuEIR`.
 
 ### model_contributors
 
-A list of all individuals involved in the forecasting effort and their affiliations. All contributors need to provide name, affiliation, and email. All email addresses provided will be added to an email distribution list for model contributors.
+A list of all individuals involved in the predicting effort and their affiliations. All contributors need to provide name, affiliation, and email. All email addresses provided will be added to an email distribution list for model contributors.
 
 The syntax of this field should be
 
@@ -56,7 +56,7 @@ Upon initial submission this field should be one of “primary”, “proposed�
 
 * *Secondary* means that model is eligible for inclusion in the analysis and evaluations.
 
-* *Other* means the forecasts will not be visualized or included in the analysis.
+* *Other* means the projections will not be visualized or included in the analysis.
 
 
 ### methods
@@ -72,7 +72,7 @@ A description of the data sources used to inform the model. For example, sources
 
 ### license
 
-By default, forecasts are released under a CC-BY 4.0 license. If you would like to release your projections under a different license, please specify a [standard license](https://github.com/cdcepi/Flusight-forecast-data/blob/master/accepted-licenses.csv) in the license field of your metadata file.
+By default, projections are released under a CC-BY 4.0 license. If you would like to release your projections under a different license, please specify a [standard license](https://github.com/cdcepi/Flusight-forecast-data/blob/master/accepted-licenses.csv) in the license field of your metadata file.
 
 ### team_funding
 
