@@ -30,11 +30,11 @@ Scenario projections has to be submitted using pull requests from a forked versi
 
 	(The name of the branch should be new, for example "submit_branch_YYYYMMDD").
 
-7. Navigate to the `model-output` folder (where all the forecasts are stored).
+7. Navigate to the `model-output` folder (where all the projections are stored).
 
 	**ONLY BEFORE THE FIRST SUBMISSION**: Create and name your own folder in the format `team-model` (where team and model correspond to the `team_abbr` and `model_abbr` fields of the metadata file). 
 
-8. Copy your forecasts/changes file to your forecasts folder (the `team-model` folder above). 
+8. Copy your projections/changes file to your projections folder (the `team-model` folder above). 
 
 9. Commit your changes via the standard git commands:
 	
