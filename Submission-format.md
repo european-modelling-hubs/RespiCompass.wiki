@@ -24,6 +24,6 @@ The parquet file must be contain only the following columns (in any order). No a
 | [`horizon`](#horizon) | integer | Weeks ahead from the origin date(*) corresponding to the predicted value|
 | [`target_end_date`](#target_end_date) | date string | Target date corresponding to the projected value. Values must be a date in the format `YYYY-MM-DD`. |
 | [`output_type`](#output_type) | String | One of "quantile" or "sample" |
-| [`output_type_id`](#output_type_id) | String ('1' to '100' for samples, one of the allowed quantiles for quantile output type) | A string identifying i) the stochastic run for sample data, ii) the quantile for quantile data |
+| [`output_type_id`](#output_type_id) | String/Integer | When `output_type = "quantile"`, one of the 23 accepted quantiles. When `output_type = "sample"` shall bean integer from 1 to 100 identifying the stochastic run for sample data. |
 | [`value`](#value) | float | The value of the prediction for the given target |
 
