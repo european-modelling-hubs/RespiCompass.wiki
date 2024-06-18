@@ -44,21 +44,6 @@ model_contributors:
 
 For each contributor, you can also add the optional `twitter` and `orcid` fields.
 
-### team\_model\_designation
-
-Upon initial submission this field should be one of “primary”, “proposed” or “other”. For teams submitting only one model, this should be “primary”. For each team, only one model can be designated as “primary”.
-
-* *Primary* means the model will be scored in evaluations, eligible for inclusion in the ensemble, and visualized.
-
-* *Proposed* means the team would like the model to be considered as a "secondary" model rather than an "other" model.
-  * The Hub team will determine whether the model's methodology is distinct enough that the model should be included in the analysis, in which case the model will get the "secondary" designation.
-  * If the methodology is not distinct enough, e.g. it differs from the primary model by setting certain parameters to specific values, then the model will be designated as "other".
-
-* *Secondary* means that model is eligible for inclusion in the analysis and evaluations.
-
-* *Other* means the projections will not be visualized or included in the analysis.
-
-
 ### methods
 
 A brief description of your methodology that is less than 200 characters.
@@ -73,6 +58,20 @@ A description of the data sources used to inform the model. For example, sources
 ### license
 
 By default, projections are released under a CC-BY 4.0 license. If you would like to release your projections under a different license, please specify a [standard license](https://github.com/cdcepi/Flusight-forecast-data/blob/master/accepted-licenses.csv) in the license field of your metadata file.
+
+### team\_model\_designation
+
+Upon initial submission this field should be one of “primary”, “proposed” or “other”. For teams submitting only one model, this should be “primary”. For each team, only one model can be designated as “primary”.
+
+* *Primary* means the model will be scored in evaluations, eligible for inclusion in the ensemble, and visualized.
+
+* *Proposed* means the team would like the model to be considered as a "secondary" model rather than an "other" model.
+  * The Hub team will determine whether the model's methodology is distinct enough that the model should be included in the analysis, in which case the model will get the "secondary" designation.
+  * If the methodology is not distinct enough, e.g. it differs from the primary model by setting certain parameters to specific values, then the model will be designated as "other".
+
+* *Secondary* means that model is eligible for inclusion in the analysis and evaluations.
+
+* *Other* means the projections will not be visualized or included in the analysis.
 
 ### team_funding
 
