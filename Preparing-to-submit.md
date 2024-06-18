@@ -1,10 +1,10 @@
-Below we explain the steps needed to submit your first forecast to this hub. 
+Below we explain the steps needed to submit your first scenario projections to this hub. 
 
-We rely on GitHub to store and interact with forecasts. To submit projections, you will need a free GitHub account. 
+We rely on GitHub to store and interact with projections. To submit projections, you will need a free GitHub account. 
 
 Broadly, the steps to submit are:
 
-1. [Fork](https://guides.github.com/activities/forking/) this repository (called `respicompass`)
+1. [Fork](https://guides.github.com/activities/forking/) this repository (called `RespiCompass`)
     - Use the `Fork` button at the top right of the main page of the repository
     - (optional) In case you want to use the CLI and keep your fork synchronized with the main repository, [configure a remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) and [sync](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) your fork
 
@@ -37,7 +37,7 @@ Broadly, the steps to submit are:
 
 4. Submit metadata and/or projections by [creating a pull request](https://guides.github.com/activities/forking/#making-a-pull-request)
 
-It is possible to submit the forecasts in two different ways, depending on personal preferences and technical expertise: the gitHub Web interface and the command line.
+It is possible to submit the projections in two different ways, depending on personal preferences and technical expertise: the gitHub Web interface and the command line.
 The steps above are explained in more detail in the following pages, providing instructions for: 
 
 * [submitting via the website](Submitting-using-GitHub-Website)
