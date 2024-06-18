@@ -5,9 +5,10 @@ The parquet file must use a standardised file name, and contain specific variabl
 ## File name
 Each projection file within the subdirectory should have the following name format:
 
-`<season_cycle_round_id>-<team>-<model>.parquet`
+`<round_id>-<team>-<model>.parquet`
 
-The `<season_cycle_round_id>` is defined for each submission round and disease. The `team` and `model` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file).
+The `<round_id>` is defined uniquely for each submission round and disease. It is composed by the `season_cycle`, identifying the season and the submission cycle, and the `disease` indicator.
+The `team` and `model` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file).
 
 ## File format
 ### Required variables
@@ -15,7 +16,7 @@ The parquet file must be contain only the following columns (in any order). No a
 
 | column | column type | description |
 | -------- | -------- | ------- |
-| [`round_id`](#round_id) | string | The id of the submission round, composed by the season cycle ('2024_2025_1') plus the disease round ('FLU1'). Will be defined for each round. |
+| [`round_id`](#round_id) | string | The id of the submission round, e.g. '2020-2025_1_FLU', composed by the season cycle ('2024_2025_1') plus the disease ('FLU'). Will be defined for each round. |
 | [`scenario_id`](#scenario_id) | string | Id of the scenario as described in the round specifications|
 | [`target`](#target) | string | One of the targets defined/allowed for the round |
 | [`location`](#target_horizon) | ISO2 string | The ISO2 code for the European country |
