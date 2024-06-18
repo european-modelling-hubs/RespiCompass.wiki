@@ -17,7 +17,7 @@ The parquet file must be contain only the following columns (in any order). No a
 | column | column type | description |
 | -------- | -------- | ------- |
 | [`round_id`](#round_id) | string | The id of the submission round, e.g. '2020-2025_1_FLU', composed by the season cycle ('2024_2025_1') plus the disease ('FLU'). Will be defined for each round. |
-| [`scenario_id`](#scenario_id) | string | Id of the scenario as described in the round specifications|
+| [`scenario_id`](#scenario_id) | string | Id of the scenario as described in the round specifications (e.g. 'A', 'B', ...)|
 | [`target`](#target) | string | One of the targets defined/allowed for the round |
 | [`location`](#target_horizon) | ISO2 string | The ISO2 code for the European country |
 | [`pop_group`](#pop_group) | string | The age bin, or another population breakdown identifier, as defined in the round specs |
