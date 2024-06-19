@@ -16,5 +16,6 @@ In this Wiki, you will find guidance on how to [prepare for the first submission
   * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
   * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
 * Rounds
-  * [COVID-19 - Round 1 2024/2025](https://github.com/european-modelling-hubs/RespiCompass/blob/main/round1_2425_covid.md)
-  * [Influenza - Round 1 2024/2025](https://github.com/european-modelling-hubs/RespiCompass/blob/main/round1_2425_influenza.md)
+  * Season 2024-2025 / 1
+    * [COVID-19](https://github.com/european-modelling-hubs/RespiCompass/blob/main/round1_2425_covid.md)
+    * [Influenza](https://github.com/european-modelling-hubs/RespiCompass/blob/main/round1_2425_influenza.md)
