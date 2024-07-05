@@ -29,6 +29,7 @@ The parquet file must be contain only the following columns (in any order). No a
 
 (*): The origin date of the scenario simulations will be defined for each round and season_cycle and mentioned explicitly in the github Wiki documentation. 
 
+## Parquet file format
 The "arrow" library can be used to read/write the parquet files in [R](https://arrow.apache.org/docs/r/index.html) and in [Python](https://arrow.apache.org/docs/python/parquet.html), where "pandas" library can be used as well.
 
 For example, in R you can load "arrow" and then:
