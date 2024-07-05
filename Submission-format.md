@@ -4,11 +4,12 @@ The "arrow" library can be used to read/write the files in [R](https://arrow.apa
 
 For example, in R you can load "arrow" and then:
 ```R
-# To read "parquet" file format:
+file_name <- ”model-output/team-model/round_id-team-model.parquet”
+
+# To read "parquet" file format
 arrow::read_parquet(filename)
 
-# To write "parquet" file format:
-file_name <- ”model-output/team-model/round_id-team-model.parquet”
+# To write "parquet" file format
 arrow::write_parquet(df, file_name)
 
 ```
@@ -17,12 +18,10 @@ The following code does the same but using Python and "pandas":
 ```Python
 import pandas as pd
 
-...
-file_name = 'model-output/team-model/round_id-team-model.gz.parquet'
+file_name = 'model-output/team-model/round_id-team-model.parquet'
 
 # To read "parquet" file format:
 df = pd.read_parquet(file_name)
-
 
 # Write "parquet" file format
 df.to_parquet(file_name)
