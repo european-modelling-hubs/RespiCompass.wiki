@@ -1,33 +1,5 @@
 Projections should be stored as a [parquet file](https://parquet.apache.org/) in your `model-output/team-model` folder.
 
-The "arrow" library can be used to read/write the files in [R](https://arrow.apache.org/docs/r/index.html) and in [Python](https://arrow.apache.org/docs/python/parquet.html), where "pandas" library can be used as well.
-
-For example, in R you can load "arrow" and then:
-```R
-file_name <- ”model-output/team-model/round_id-team-model.parquet”
-
-# To read "parquet" file format
-arrow::read_parquet(filename)
-
-# To write "parquet" file format
-arrow::write_parquet(df, file_name)
-
-```
-
-The following code does the same but using Python and "pandas":
-```Python
-import pandas as pd
-
-file_name = 'model-output/team-model/round_id-team-model.parquet'
-
-# To read "parquet" file format:
-df = pd.read_parquet(file_name)
-
-# Write "parquet" file format
-df.to_parquet(file_name)
-
-```
-
 The parquet file must use a standardised file name, and contain specific variable names and values which identify the projections you are submitting. The automatic check validates both the filename and file contents to ensure the file is correct.
 
 ## File name
@@ -56,3 +28,32 @@ The parquet file must be contain only the following columns (in any order). No a
 | [`value`](#value) | float | The value of the prediction for the given target. |
 
 (*): The origin date of the scenario simulations will be defined for each round and season_cycle and mentioned explicitly in the github Wiki documentation. 
+
+The "arrow" library can be used to read/write the parquet files in [R](https://arrow.apache.org/docs/r/index.html) and in [Python](https://arrow.apache.org/docs/python/parquet.html), where "pandas" library can be used as well.
+
+For example, in R you can load "arrow" and then:
+```R
+file_name <- ”model-output/team-model/round_id-team-model.parquet”
+
+# To read "parquet" file format
+arrow::read_parquet(filename)
+
+# To write "parquet" file format
+arrow::write_parquet(df, file_name)
+
+```
+
+The following code does the same but using Python and "pandas":
+```Python
+import pandas as pd
+
+file_name = 'model-output/team-model/round_id-team-model.parquet'
+
+# To read "parquet" file format:
+df = pd.read_parquet(file_name)
+
+# Write "parquet" file format
+df.to_parquet(file_name)
+
+```
+
