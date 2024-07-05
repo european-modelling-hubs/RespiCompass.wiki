@@ -8,7 +8,7 @@ Scenario projections has to be submitted using pull requests from a forked versi
 
 	b. *Subsequent submissions.* Navigate to your *team-model* submission folder under `model-output` and click on the `AddFile / Upload files` button in the upper-right corner; then drag and drop your files (or choose it using the file browser).
 
-4. Give the commit a meaningful name (e.g. 'TeamName ModelName Metadata/round_id'), select "Commit directly to the main branch" option and click `Commit changes` to commit changes to your local fork.
+4. Give the commit a meaningful name (e.g. 'TeamName ModelName Metadata/round_id', based on submission type), select "Commit directly to the main branch" option and click `Commit changes` to commit changes to your local fork.
 
 	*Since your changes are uploaded to the local fork, you need to open a Pull Request.*
 
