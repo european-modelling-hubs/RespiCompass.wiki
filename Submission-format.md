@@ -35,6 +35,7 @@ The "arrow" library can be used to read/write the parquet files in [R](https://a
 For example, in R you can load "arrow" and then:
 ```R
 library("arrow")
+
 file_name <- ”model-output/team-model/round_id-team-model.parquet”
 
 # To read "parquet" file format
