@@ -4,7 +4,7 @@ The text file should be named `[team]-[model].yml` and saved in the [`model-meta
 
 This `team-model.yml` file shall be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html), copying the below structure. This document describes each of the parameters (keys) in the yaml file. Please order the variables in this order. You can consult an [example metadata file](TODO) for further guidance. Each line should contain one `key: value` pair.
 
-Upon first submission, a series of checks will be run on the Metadata file, and an error thrown if any of the checks fails - a common problem, for example, is that the text contains a colon (`:`) - if that is the case, best to put quotation marks (`"`) around the entry. If you are having trouble getting the metadata to pass the checks, please do not hesitate to get in touch with us. For future submission, the metadata file only needs to be changed if there is a change in the model information (e.g., additional input data is being used).
+Upon first submission, a series of checks will be run on the Metadata file, and an error thrown if any of the checks fails - a common problem, for example, is that the text contains a colon (`:`) - if that is the case, you may instead put quotation marks (`"`) around the entry. If you are having trouble getting the metadata to pass the checks, please do not hesitate to get in touch with us [European.Modelling.Hub@ecdc.europa.eu](mailto:European.Modelling.Hub@ecdc.europa.eu). For future submission, the metadata file only needs to be changed if there is a change in the model information (e.g., additional input data is being used).
 
 ## Required parameters
 
