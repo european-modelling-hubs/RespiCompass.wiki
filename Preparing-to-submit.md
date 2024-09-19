@@ -9,7 +9,7 @@ Broadly, the steps to submit are:
     - (optional) In case you want to use the CLI and keep your fork synchronized with the main repository, [configure a remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) and [sync](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) your fork
 
 
-2. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder `model-metadata`(https://github.com/european-modelling-hubs/RespiCompass/tree/main/model-metadata) and named:
+2. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder [`model-metadata`](https://github.com/european-modelling-hubs/RespiCompass/tree/main/model-metadata) and named:
 
     **`team-model.yml`**
 
