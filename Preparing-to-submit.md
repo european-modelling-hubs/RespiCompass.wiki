@@ -21,7 +21,7 @@ Broadly, the steps to submit are:
     Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign.
 
 
-3. Create a new sub-directory for your team. Each team stores their projections in a separate folder within the `model-output`(https://github.com/european-modelling-hubs/RespiCompass/tree/main/model-output) folder of this repository.
+3. Create a new sub-directory for your team. Each team stores their projections in a separate folder within the [model-output](https://github.com/european-modelling-hubs/RespiCompass/tree/main/model-output) folder of this repository.
 	Before submitting your first projection, please create and name your own folder in the format:
     
     **`team-model`**
