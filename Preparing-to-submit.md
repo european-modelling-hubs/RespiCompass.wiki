@@ -35,7 +35,7 @@ Broadly, the steps to submit are:
     If submitting multiple models, please create a `team-model` folder for each one.
 
 
-4. Submit metadata and/or projections by [creating a pull request](https://guides.github.com/activities/forking/#making-a-pull-request)
+4. Submit metadata and/or projections by [creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
 It is possible to submit the projections in two different ways, depending on personal preferences and technical expertise: the gitHub Web interface and the command line.
 The steps above are explained in more detail in the following pages, providing instructions for: 
