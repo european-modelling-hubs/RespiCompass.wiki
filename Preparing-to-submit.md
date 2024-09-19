@@ -1,6 +1,6 @@
 Below we explain the steps needed to submit your first scenario projections to this hub. 
 
-We rely on GitHub to store and interact with projections. To submit projections, you will need a free GitHub account. 
+We rely on GitHub to store and interact with projections. To submit projections, you will need a free GitHub account; if you don't have one you can use the "Sign up" link at the top-right of the page. 
 
 Broadly, the steps to submit are:
 
