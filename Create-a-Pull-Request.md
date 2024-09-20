@@ -1,4 +1,3 @@
-## Create a Pull Request
 Once that your submission is uploaded to your fork, you can create a pull request to propose changes you've made.
 
 1. Move to your fork main folder and click on `Contribute / Open pull request` button.
