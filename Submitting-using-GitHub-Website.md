@@ -16,7 +16,7 @@ Scenario projections has to be submitted using pull requests from a forked versi
 
 6. Make sure that the `base repository` is the main repository and the `head repository` is your fork.
 
-7. Enter as title of the PR your team name, model name and submission date, and then click on `Create pull request` button.
+7. Enter as title of the PR your team name, model name and round_id, and then click on `Create pull request` button.
 
 8. Wait for validation and merge.
 
