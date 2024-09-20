@@ -42,7 +42,7 @@ Scenario projections has to be submitted using pull requests from a forked versi
 	
 	*git commit -m "Commit comment"*
 
-10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the [RespiCompass](https://github.com/european-modelling-hubs/RespiCompass) repository. Please use your team name, model name and submission date as the *title* of the pull request.
+10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the [RespiCompass](https://github.com/european-modelling-hubs/RespiCompass) repository. Please use your team name, model name and and round_id as the *title* of the pull request.
 
 	*gh pr create*
 
