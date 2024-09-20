@@ -8,6 +8,6 @@ Once that your submission is uploaded to your fork, you can create a pull reques
 [[images/create_pr/compare.png]]
 
 1. Enter as title of the PR your team name, model name and and round_id, and then click on `Create pull request` button.
-[[images/create_pr/title_create_pr]]
+[[images/create_pr/title_create_pr.png]]
 
 1. Wait for validation and merge.
