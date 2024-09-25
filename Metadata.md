@@ -1,6 +1,6 @@
 Each model is required to have metadata stored in a text file. Please read the instructions here carefully before preparing the first submission, as this will fail if the metadata file is not supplied, or not supplied in the right format.
 
-The text file should be named `[team]-[model].yml` and saved in the [`model-metadata/` directory](https://github.com/european-modelling-hubs/respicompass/tree/main/model-metadata). Each of `[team]` and `[model]` are text strings that are less than 15 alphanumeric characters, and can't include a hyphen or whitespace. They must correspond to the `team_abbr` and `model_abbr` parameters listed below.
+The text file should be named `<team>-<model>.yml` and saved in the [`model-metadata/` directory](https://github.com/european-modelling-hubs/respicompass/tree/main/model-metadata). Each of `<team>` and `<model>` are text strings that are less than 15 alphanumeric characters, and can't include a hyphen or whitespace. They must correspond to the `team_abbr` and `model_abbr` parameters listed below.
 
 This `team-model.yml` file shall be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html), copying the below structure. This document describes each of the parameters (keys) in the yaml file. Please order the variables in this order. You can consult an [example metadata file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/model-metadata/ISI-TestModel.yml) for further guidance. Each line should contain one `key: value` pair.
 
