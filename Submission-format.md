@@ -1,4 +1,4 @@
-Projections should be stored as a [parquet file](https://parquet.apache.org/) in your `model-output/team-model` folder.
+Projections should be stored as a [parquet file](https://parquet.apache.org/) in your `model-output/<team>-<model>` folder.
 
 The parquet file must use a standardised file name, and contain specific variable names and values which identify the projections you are submitting. The automatic check validates both the filename and file contents to ensure the file is correct.
 
@@ -8,7 +8,7 @@ Each projection file within the subdirectory should have the following name form
 `<round_id>-<team>-<model>.parquet`
 
 The `<round_id>` is defined uniquely for each submission round and disease. It is composed by the `season_cycle`, identifying the season and the submission cycle, and the `disease` indicator.
-The `team` and `model` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file).
+The `<team>` and `<model>` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file). E.g. `model-output/UMass-MechBayes/2024_2025_1_FLU-UMass-MechBayes.parquet`
 
 ## File format
 ### Required variables
