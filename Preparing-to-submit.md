@@ -11,28 +11,28 @@ Broadly, the steps to submit are:
 
 2. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder [`model-metadata`](https://github.com/european-modelling-hubs/RespiCompass/tree/main/model-metadata) and named:
 
-    **`team-model.yml`**
+    **`<team>-<model>.yml`**
 
     Where:
     
-    * `team` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
-    * `model` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
+    * `<team>` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
+    * `<model>` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
 	
-    Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign.
+    Both `<team>` and `<model>` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. E.g. `model-metadata/UMass-MechBayes.yml`
 
 
 3. Create a new sub-directory for your team. Each team stores their projections in a separate folder within the [`model-output`](https://github.com/european-modelling-hubs/RespiCompass/tree/main/model-output) folder of this repository.
 	Before submitting your first projection, please create and name your own folder in the format:
     
-    **`team-model`**
+    **`<team>-<model>`**
     
 	Where:
     
-	* `team` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
-	* `model` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
+	* `<team>` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
+	* `<model>` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
 	
-    Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. 
-    If submitting multiple models, please create a `team-model` folder for each one.
+    Both `<team>` and `<model>` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. E.g. `model-output/UMass-MechBayes/`
+    If submitting multiple models, please create a `<team>-<model>` folder for each one. 
 
 
 4. Submit metadata and/or projections by [[creating a pull request | Create a Pull Request]]
