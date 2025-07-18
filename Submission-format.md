@@ -60,5 +60,5 @@ df.to_parquet(file_name)
 
 ```
 
-You can consult an [example model output parquet file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/model-output/ISI-TestModel/2025_2026_1_RSV-ISI-TestModel.parquet) for further guidance. 
+<!-- You can consult an [example model output parquet file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/model-output/ISI-TestModel/2025_2026_1_RSV-ISI-TestModel.parquet) for further guidance. -->
 
