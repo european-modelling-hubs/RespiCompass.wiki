@@ -8,7 +8,7 @@ Each projection file within the subdirectory should have the following name form
 `<round_id>-<team>-<model>.parquet`
 
 The `<round_id>` is defined uniquely for each submission round and disease. It is composed by the `season_cycle`, identifying the season and the submission cycle, and the `disease` indicator.
-The `<team>` and `<model>` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file). E.g. `model-output/UMass-MechBayes/2024_2025_1_FLU-UMass-MechBayes.parquet`
+The `<team>` and `<model>` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file). E.g. `model-output/UMass-MechBayes/2025_2026_1_RSV-UMass-MechBayes.parquet`
 
 ## File format
 ### Required variables
@@ -16,7 +16,7 @@ The parquet file must be contain only the following columns (in any order). No a
 
 | column | data type | description |
 | -------- | -------- | ------- |
-| [`round_id`](#round_id) | string | The id of the submission round, e.g. '2024_2025_1_FLU', composed by the season cycle ('2024_2025_1') plus the disease ('FLU'). Will be defined for each round. |
+| [`round_id`](#round_id) | string | The id of the submission round, '2025_2026_1_RSV', composed by the season cycle ('2025_2026_1') plus the disease ('RSV'). Will be defined for each round. |
 | [`scenario_id`](#scenario_id) | string | Id of the scenario as described in the round specifications (e.g. 'A', 'B', ...).|
 | [`target`](#target) | string | One of the targets defined/allowed for the round. |
 | [`location`](#target_horizon) | string | One of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes for the European country. We provide a [geocode file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 codes or, if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html). |
