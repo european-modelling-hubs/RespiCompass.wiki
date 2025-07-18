@@ -23,8 +23,8 @@ The parquet file must be contain only the following columns (in any order). No a
 | [`pop_group`](#pop_group) | string | The age bin, or another population breakdown identifier, as defined in the round specs. |
 | [`horizon`](#horizon) | integer | Values in the horizon column must be an integer indicating the weeks ahead from the origin date corresponding to the predicted value. Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/supporting-files/isoweeks.csv) for CSV files converting between dates and ISO weeks.|
 | [`target_end_date`](#target_end_date) | date | Target date corresponding to the projected value. Values must be a date in the format `YYYY-MM-DD`. |
-| [`output_type`](#output_type) | string | One of "quantile" or "sample". |
-| [`output_type_id`](#output_type_id) | string | When `output_type = "sample"` shall be a value from 1 to 300 identifying the stochastic run for sample data. When `output_type = "quantile"`, one of the 23 accepted quantiles, i.e. 0.010 0.025 0.050 0.100 0.150 0.200 0.250 0.300 0.350 0.400 0.450 0.500 0.550 0.600 0.650 0.700 0.750 0.800 0.850 0.900 0.950 0.975 0.990 as a string . |
+| [`output_type`](#output_type) | string | Value for output_type is fixed to "sample". |
+| [`output_type_id`](#output_type_id) | string | Shall be a value from 1 to 300 identifying the stochastic run for sample data. |
 | [`value`](#value) | double | The value of the prediction for the given target. |
 
 (*): The origin date of the scenario simulations will be defined for each round and season_cycle and mentioned explicitly in the github Wiki documentation. 
@@ -60,5 +60,5 @@ df.to_parquet(file_name)
 
 ```
 
-You can consult an [example model output parquet file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/model-output/ISI-TestModel/2024_2025_1_FLU-ISI-TestModel.parquet) for further guidance. 
+You can consult an [example model output parquet file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/model-output/ISI-TestModel/2025_2026_1_RSV-ISI-TestModel.parquet) for further guidance. 
 
