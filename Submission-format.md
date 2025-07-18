@@ -23,8 +23,8 @@ The parquet file must be contain only the following columns (in any order). No a
 | [`pop_group`](#pop_group) | string | The age bin, or another population breakdown identifier, as defined in the round specs. |
 | [`horizon`](#horizon) | integer | Values in the horizon column must be an integer indicating the weeks ahead from the origin date corresponding to the projected value. Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/RespiCompass/blob/main/supporting-files/isoweeks.csv) for CSV files converting between dates and ISO weeks.|
 | [`target_end_date`](#target_end_date) | date | Target date corresponding to the projected value. Values must be a date in the format `YYYY-MM-DD`. |
-| [`output_type`](#output_type) | string | Value for output_type is fixed to "sample". |
-| [`output_type_id`](#output_type_id) | string | Shall be a value from 1 to 300 identifying the stochastic run for sample data. |
+| [`output_type`](#output_type) | string | output_type value for trajectories  is fixed at "sample". |
+| [`output_type_id`](#output_type_id) | string | Shall be a value from '1' to '300' identifying the stochastic run for sample data. |
 | [`value`](#value) | double | The value of the prediction for the given target. |
 
 (*): The origin date of the scenario simulations will be defined for each round and season_cycle and mentioned explicitly in the github Wiki documentation. 
