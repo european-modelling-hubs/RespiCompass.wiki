@@ -8,7 +8,7 @@ Each projection file within the subdirectory should have the following name form
 `<round_id>-<team>-<model>.parquet`
 
 The `<round_id>` is defined uniquely for each submission round and disease. It is composed by the `season_cycle`, identifying the season and the submission cycle, and the `disease` indicator.
-The `<team>` and `<model>` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file). E.g. `model-output/UMass-MechBayes/2025_2026_1_RSV-UMass-MechBayes.parquet`
+The `<team>` and `<model>` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file). E.g. `model-output/ISI-TestModel/2025_2026_1_RSV-ISI-TestModel.parquet`
 
 ## File format
 ### Required variables
