@@ -18,13 +18,13 @@ The name of your model, must be at most 50 characters long.
 The abbreviated name of the the team submitting the model. This is for uniquely identifying the team 
 in our system, and should be equal to the first part of the name of your sub-directory in the 
 `model-output` folder (the part before the hyphen `-`).
-This should be a short name for the team that is less than 15 characters, and  can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. Examples of a valid model_abbr string are `UMass` or `UCLA`.
+This should be a short name for the team that is less than 15 characters, and  can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. Examples of a valid model_abbr string are `Ecdc` or `ISI`.
 
 ### model_abbr
 The abbreviated name of the the model. This is for uniquely identifying the model in our system, and should be equal to the second part of the name of your sub-directory 
 in the `model-output` folder (the part after the hyphen `-`).
 This should be a short name for the model that is less than 15 characters, and  can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. 
-Examples of a valid model_abbr string are `MechBayes` or `SuEIR`.
+Examples of a valid model_abbr string are `TestModel` or `SvEIR`.
 
 ### model_contributors
 
