@@ -18,7 +18,7 @@ Broadly, the steps to submit are:
     * `<team>` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
     * `<model>` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
 	
-    Both `<team>` and `<model>` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign (e.g.: `model-metadata/UMass-MechBayes.yml`)
+    Both `<team>` and `<model>` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign (e.g.: `model-metadata/ISI-TestModel.yml`)
 
 
 3. Create a new sub-directory for your team. Each team stores their projections in a separate folder within the [`model-output`](https://github.com/european-modelling-hubs/RespiCompass/tree/main/model-output) folder of this repository.
@@ -31,7 +31,7 @@ Broadly, the steps to submit are:
 	* `<team>` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
 	* `<model>` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
 	
-    Both `<team>` and `<model>` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign (e.g.: `model-output/UMass-MechBayes/`).
+    Both `<team>` and `<model>` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign (e.g.: `model-output/ISI-TestModel/`).
 
     If submitting multiple models, please create a `<team>-<model>` folder for each one
 
